@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Cuestionario Duelo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- PANTALLA 1: INICIO -->
+    <div id="pantalla-registro" class="modulo">
+      <h1>Cuestionario Duelo</h1>
+      <p class="descripcion">5 preguntas por participante</p>
+
+      <div class="campo">
+        <label for="jugador1">Participante 1</label>
+        <input type="text" id="jugador1" value="Participante 1" placeholder="Nombre">
+      </div>
+
+      <div class="campo">
+        <label for="jugador2">Participante 2</label>
+        <input type="text" id="jugador2" value="Participante 2" placeholder="Nombre">
+      </div>
+
+      <button id="btn-iniciar" class="btn btn-primario">Iniciar Cuestionario</button>
+    </div>
+
+    <!-- PANTALLA 2: PREGUNTAS -->
+    <div id="pantalla-quiz" class="modulo oculto">
+      <div class="encabezado">
+        <div id="nombre-turno" class="tag-turno">Participante 1</div>
+        <div id="contador-pregunta" class="contador">1 / 5</div>
+      </div>
+
+      <div class="pregunta-contenedor">
+        <h2 id="pregunta">Cargando pregunta...</h2>
+      </div>
+
+      <div id="opciones" class="lista-opciones"></div>
+    </div>
+
+    <!-- PANTALLA 3: CLASIFICACIÓN -->
+    <div id="pantalla-resultado" class="modulo oculto">
+      <h2>Tabla de Clasificación</h2>
+      <p class="descripcion" id="resultado-global">Resultados finales</p>
+
+      <div class="tabla-resultados">
+        <div class="fila-resultado fila-1">
+          <span class="posicion">1º</span>
+          <span id="nombre-p1" class="nombre">-</span>
+          <span id="puntos-p1" class="puntaje">0 pts</span>
+        </div>
+
+        <div class="fila-resultado fila-2">
+          <span class="posicion">2º</span>
+          <span id="nombre-p2" class="nombre">-</span>
+          <span id="puntos-p2" class="puntaje">0 pts</span>
+        </div>
+      </div>
+
+      <button id="btn-reiniciar" class="btn btn-secundario">Nuevo Intento</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
